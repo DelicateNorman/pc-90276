@@ -1,0 +1,4 @@
+Cartesian equations, divergence, curl, two phases and averaged fourth power: exact
+sharp rectangle test: final ratio 22500900009/90006000100 ; odd-index control curl 0, energy pi/12
+dual and two-point checks exact; p=3 and 4 constants [3.0118850980166168194256 +/- 1.65e-23] [4.8367983046245809349175 +/- 4.21e-23]
+PASS
